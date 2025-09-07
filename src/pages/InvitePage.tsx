@@ -1,4 +1,4 @@
-import { shareURL } from "@telegram-apps/sdk-react";
+// import { shareURL } from "@telegram-apps/sdk-react";
 import WebApp from "@twa-dev/sdk";
 
 const InvitePage = () => {
